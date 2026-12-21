@@ -1,4 +1,6 @@
-package textutil
+// Package main provides string and byte slice truncation and shortening utilities
+// designed to be safe for UTF-8 boundaries and Unicode code points.
+package main
 
 import (
 	"strings"
